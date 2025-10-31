@@ -6,16 +6,27 @@ import java.util.List;
 public class CustomList {
     private List<City> cities;
 
+    // constructor for testing
+    public CustomList(List<City> cities) {
+        this.cities = cities;
+    }
+
     public CustomList() {
         this.cities = new ArrayList<>();
     }
 
+    // return number of cities
+    public int getCount() {
+        return cities.size();
+    }
+
+    // add a city to the list
     public void addCity(City city) {
         cities.add(city);
     }
 
-    
-
-    // Will be implemented later using TDD (leave blank for now)
-    // public boolean hasCity(City city) { ... }
+    // check if a city exists in the list
+    public boolean hasCity(City city) {
+        return cities.contains(city);
+    }
 }
